@@ -1,0 +1,62 @@
+{
+ "mode": "rules",
+ "provider": "règles",
+ "date": "2026-12-26",
+ "interpretation": {
+  "accuracy": 0.35,
+  "n": 40,
+  "ms_per_message": 0.025896925001234194,
+  "confusion": {
+   "yes": {
+    "yes": 5,
+    "no": 0,
+    "skip": 0,
+    "unclear": 7
+   },
+   "no": {
+    "yes": 0,
+    "no": 2,
+    "skip": 0,
+    "unclear": 10
+   },
+   "skip": {
+    "yes": 0,
+    "no": 1,
+    "skip": 0,
+    "unclear": 7
+   },
+   "unclear": {
+    "yes": 1,
+    "no": 0,
+    "skip": 0,
+    "unclear": 7
+   }
+  }
+ },
+ "dialogues": {
+  "accuracy": {
+   "mean": 0.21470000000000003,
+   "std": 0.013532265967760986
+  },
+  "turns": {
+   "mean": 16.387,
+   "std": 0.23180691198591155
+  },
+  "questions": {
+   "mean": 9.277999999999999,
+   "std": 0.11409547658771468
+  },
+  "hit5": {
+   "mean": 0.184,
+   "std": 0.04599516882842757
+  },
+  "ndcg5": {
+   "mean": 0.09917092736149195,
+   "std": 0.01807026548216989
+  },
+  "recall10": {
+   "mean": 0.253,
+   "std": 0.045958918853931094
+  }
+ }
+}

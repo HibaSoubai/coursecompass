@@ -1,0 +1,294 @@
+{
+ "dev": [
+  {
+   "text": "oui",
+   "label": "yes"
+  },
+  {
+   "text": "Oui tout à fait",
+   "label": "yes"
+  },
+  {
+   "text": "ouais carrément",
+   "label": "yes"
+  },
+  {
+   "text": "avec plaisir",
+   "label": "yes"
+  },
+  {
+   "text": "ça m'intéresse beaucoup",
+   "label": "yes"
+  },
+  {
+   "text": "j'adorerais",
+   "label": "yes"
+  },
+  {
+   "text": "plutôt oui",
+   "label": "yes"
+  },
+  {
+   "text": "bien sûr que oui",
+   "label": "yes"
+  },
+  {
+   "text": "je suis partant",
+   "label": "yes"
+  },
+  {
+   "text": "pourquoi pas",
+   "label": "yes"
+  },
+  {
+   "text": "non",
+   "label": "no"
+  },
+  {
+   "text": "non merci",
+   "label": "no"
+  },
+  {
+   "text": "pas vraiment",
+   "label": "no"
+  },
+  {
+   "text": "pas du tout",
+   "label": "no"
+  },
+  {
+   "text": "ça ne m'intéresse pas",
+   "label": "no"
+  },
+  {
+   "text": "je préfère éviter",
+   "label": "no"
+  },
+  {
+   "text": "surtout pas",
+   "label": "no"
+  },
+  {
+   "text": "plutôt non",
+   "label": "no"
+  },
+  {
+   "text": "jamais de la vie",
+   "label": "no"
+  },
+  {
+   "text": "pas trop",
+   "label": "no"
+  },
+  {
+   "text": "peu importe",
+   "label": "skip"
+  },
+  {
+   "text": "je ne sais pas",
+   "label": "skip"
+  },
+  {
+   "text": "aucune idée",
+   "label": "skip"
+  },
+  {
+   "text": "ça m'est égal",
+   "label": "skip"
+  },
+  {
+   "text": "indifférent",
+   "label": "skip"
+  },
+  {
+   "text": "passez à la suivante",
+   "label": "skip"
+  },
+  {
+   "text": "ça dépend",
+   "label": "unclear"
+  },
+  {
+   "text": "oui et non",
+   "label": "unclear"
+  },
+  {
+   "text": "peut-être",
+   "label": "unclear"
+  },
+  {
+   "text": "oui mais pas trop",
+   "label": "unclear"
+  },
+  {
+   "text": "c'est quoi exactement ?",
+   "label": "unclear"
+  },
+  {
+   "text": "hmm",
+   "label": "unclear"
+  }
+ ],
+ "test": [
+  {
+   "text": "Oui, absolument",
+   "label": "yes"
+  },
+  {
+   "text": "yes",
+   "label": "yes"
+  },
+  {
+   "text": "ça me passionne",
+   "label": "yes"
+  },
+  {
+   "text": "volontiers !",
+   "label": "yes"
+  },
+  {
+   "text": "je dirais que oui",
+   "label": "yes"
+  },
+  {
+   "text": "c'est exactement ce que je cherche",
+   "label": "yes"
+  },
+  {
+   "text": "évidemment",
+   "label": "yes"
+  },
+  {
+   "text": "ça me tente bien",
+   "label": "yes"
+  },
+  {
+   "text": "j'aimerais beaucoup",
+   "label": "yes"
+  },
+  {
+   "text": "tout à fait mon genre",
+   "label": "yes"
+  },
+  {
+   "text": "ok pour moi",
+   "label": "yes"
+  },
+  {
+   "text": "affirmatif",
+   "label": "yes"
+  },
+  {
+   "text": "nope",
+   "label": "no"
+  },
+  {
+   "text": "ça ne me dit rien",
+   "label": "no"
+  },
+  {
+   "text": "très peu pour moi",
+   "label": "no"
+  },
+  {
+   "text": "ce n'est pas ma tasse de thé",
+   "label": "no"
+  },
+  {
+   "text": "je n'ai pas envie",
+   "label": "no"
+  },
+  {
+   "text": "non, sans façon",
+   "label": "no"
+  },
+  {
+   "text": "pas spécialement",
+   "label": "no"
+  },
+  {
+   "text": "aucun intérêt pour moi",
+   "label": "no"
+  },
+  {
+   "text": "je déteste ça",
+   "label": "no"
+  },
+  {
+   "text": "plutôt pas",
+   "label": "no"
+  },
+  {
+   "text": "certainement pas",
+   "label": "no"
+  },
+  {
+   "text": "bof non",
+   "label": "no"
+  },
+  {
+   "text": "je m'en fiche",
+   "label": "skip"
+  },
+  {
+   "text": "comme vous voulez",
+   "label": "skip"
+  },
+  {
+   "text": "les deux me vont",
+   "label": "skip"
+  },
+  {
+   "text": "sans préférence",
+   "label": "skip"
+  },
+  {
+   "text": "je n'ai pas d'avis",
+   "label": "skip"
+  },
+  {
+   "text": "no idea",
+   "label": "skip"
+  },
+  {
+   "text": "on passe",
+   "label": "skip"
+  },
+  {
+   "text": "ça ne change rien pour moi",
+   "label": "skip"
+  },
+  {
+   "text": "ça dépend du professeur",
+   "label": "unclear"
+  },
+  {
+   "text": "à moitié",
+   "label": "unclear"
+  },
+  {
+   "text": "mouais, à voir",
+   "label": "unclear"
+  },
+  {
+   "text": "oui enfin non",
+   "label": "unclear"
+  },
+  {
+   "text": "je ne comprends pas la question",
+   "label": "unclear"
+  },
+  {
+   "text": "un peu mais j'hésite",
+   "label": "unclear"
+  },
+  {
+   "text": "tu veux dire quoi ?",
+   "label": "unclear"
+  },
+  {
+   "text": "il faudrait que j'y réfléchisse",
+   "label": "unclear"
+  }
+ ]
+}

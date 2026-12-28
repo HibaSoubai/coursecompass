@@ -1,0 +1,12 @@
+{
+ "policy": "eri",
+ "stopping": {
+  "rule": "stability",
+  "max_questions": 10,
+  "min_questions": 3,
+  "mass": 0.6,
+  "turns": 2,
+  "overlap": 5,
+  "change": 0.05
+ }
+}
